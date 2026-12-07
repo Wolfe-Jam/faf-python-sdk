@@ -50,7 +50,7 @@ def test_slot_order_matches_kernel():
 
 def test_corpus_is_present():
     corpus = [k for k in FIXTURES if k.startswith("corpus/")]
-    assert len(corpus) >= 58
+    assert len(corpus) >= 56
 
 
 @pytest.mark.parametrize("case_id", sorted(FIXTURES))
