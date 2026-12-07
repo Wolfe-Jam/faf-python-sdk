@@ -26,7 +26,7 @@ One engine, one number: faf-python-sdk scores with the always-33 engine, exactly
 - YAML is read the way the kernel reads it; unreadable YAML scores 0 without raising.
 - `score_faf(yaml, tier=...)` still accepts `tier`; it no longer changes the slot count.
 - **Upgrading:** `result.slots` lists all 33 slots under the kernel's names (`stack.framework`, `css`, `state`, `api`, `db`, `pkg_manager`; were `frontend`, `css_framework`, `state_management`, `api_type`, `database`, `package_manager`). Code that reads slots by name needs the new names. YAML the kernel can't read now scores 0 (a duplicate key, a second document, nesting deeper than 128), and rounding is half away from zero (12.5% → 13), as the kernel does.
-- Parity harness: 845/845 fixtures match faf-kernel (`faf-scoring-kernel@3.0.0`), including the `project.faf` of 58 public repos.
+- Parity harness: 843/843 fixtures match faf-kernel (`faf-scoring-kernel@3.0.0`), including the `project.faf` of 56 public repos.
 
 See [CHANGELOG.md](CHANGELOG.md) for the full list of changes.
 
